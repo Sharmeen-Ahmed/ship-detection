@@ -22,7 +22,7 @@ if not model_path.exists():
     st.stop()
 
 upload = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
-confidence = st.slider("Confidence threshold", 0.05, 1.0, 0.25, 0.05)
+confidence = st.slider("Confidence threshold", 0.01, 1.0, 0.10, 0.01)
 
 if upload is not None:
     image = Image.open(upload).convert("RGB")
