@@ -34,7 +34,12 @@ if upload is not None:
 
     if st.button("Detect ships", type="primary"):
         with st.spinner("Detecting ships…"):
-            result = load_model().predict(source=image, conf=confidence, verbose=False)[0]
+           result = load_model().predict(
+    source=image,
+    conf=confidence,
+    iou=0.30,
+    verbose=False
+)[0]
             annotated = Image.fromarray(result.plot()[:, :, ::-1])
         result_column.image(annotated, caption="Detection result", use_container_width=True)
         result_column.metric("Objects detected", len(result.boxes))
