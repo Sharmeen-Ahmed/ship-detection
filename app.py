@@ -21,7 +21,10 @@ if not model_path.exists():
     st.warning("Add your trained best.pt file beside app.py to enable detection.")
     st.stop()
 
-upload = st.file_uploader("Upload an image", type=["jpg", "jpeg", "png"])
+upload = st.file_uploader(
+    "Upload an image",
+    type=["jpg", "jpeg", "jfif", "png"]
+)
 confidence = st.slider("Confidence threshold", 0.01, 1.0, 0.10, 0.01)
 
 if upload is not None:
