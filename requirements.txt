@@ -1,3 +1,7 @@
 streamlit
 ultralytics
-Pillow
+torch
+torchvision
+opencv-python-headless
+pillow
+numpy
