@@ -25,7 +25,7 @@ upload = st.file_uploader(
     "Upload an image",
     type=["jpg", "jpeg", "jfif", "png"]
 )
-confidence = st.slider("Confidence threshold", 0.01, 1.0, 0.10, 0.01)
+confidence = st.slider("Confidence threshold", 0.01, 1.0, 0.40, 0.01)
 
 if upload is not None:
     image = Image.open(upload).convert("RGB")
