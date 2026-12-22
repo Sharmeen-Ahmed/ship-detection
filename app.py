@@ -40,7 +40,7 @@ if upload is not None:
     iou=0.30,
     verbose=False
 )[0]
-            annotated = Image.fromarray(result.plot()[:, :, ::-1])
+        annotated = Image.fromarray(result.plot()[:, :, ::-1])
         result_column.image(annotated, caption="Detection result", use_container_width=True)
         result_column.metric("Objects detected", len(result.boxes))
 
